@@ -2,7 +2,7 @@ import { Flex } from './uis/flex/flex'
 import { Header } from './uis/header/header'
 import { LinkCard } from './uis/linkCard/linkCard'
 import { Avatar } from './uis/avatar/avatar'
-import { Tag } from './uis/tag/tag'
+// import { Tag } from './uis/tag/tag'
 import iconImage from './assets/image.jpg'
 
 /* === プロフィール部分 === */
@@ -63,39 +63,39 @@ const SocialLinkSection = () => {
   </Flex>
 }
 
-/* Step Ex1. SNS以外のリンクも表示させる */
-const PersonalLinkSection = () => {
-  // const personalLinks: LinkData[] = [
-  //   {
-  //     title: 'ポートフォリオサイト',
-  //     subtitle: 'これまで作った作品',
-  //     url: 'https://portfolio.example.com',
-  //   },
-  //   {
-  //     title: '技術ブログ',
-  //     subtitle: 'エンジニアブログ',
-  //     url: 'https://taro-blog.example.com',
-  //   },
-  // ]
+// /* Step Ex1. SNS以外のリンクも表示させる */
+// const PersonalLinkSection = () => {
+//   // const personalLinks: LinkData[] = [
+//   //   {
+//   //     title: 'ポートフォリオサイト',
+//   //     subtitle: 'これまで作った作品',
+//   //     url: 'https://portfolio.example.com',
+//   //   },
+//   //   {
+//   //     title: '技術ブログ',
+//   //     subtitle: 'エンジニアブログ',
+//   //     url: 'https://taro-blog.example.com',
+//   //   },
+//   // ]
 
-  return <Flex direction='column' gap='md'>
-    <Header title="Links" as='h2' />
+//   return <Flex direction='column' gap='md'>
+//     <Header title="Links" as='h2' />
 
-    {/* 💡SNS以外のリンクを表示させるコードを書いてみよう */}
-  </Flex>
-}
+//     {/* 💡SNS以外のリンクを表示させるコードを書いてみよう */}
+//   </Flex>
+// }
 
-/* === Step Ex2. タグを表示させる */
-const TagSection = () => {
-  const tags = ['React', 'TypeScript', 'Unity', 'ゲーム制作', '写真']
+// /* === Step Ex2. タグを表示させる */
+// const TagSection = () => {
+//   const tags = ['React', 'TypeScript', 'Unity', 'ゲーム制作', '写真']
 
-  {/* 💡完成画像を参考に、タグを表示させるコードを書いてみましょう
-    タグは Tag コンポーネントで表示できます
-    App 内に TagSection を配置するのも忘れずに！ */}
-  return <Flex direction='row' gap='sm' wrap='wrap' justify='center'>
-    <></>
-  </Flex>
-}
+//   {/* 💡完成画像を参考に、タグを表示させるコードを書いてみましょう
+//     タグは Tag コンポーネントで表示できます
+//     App 内に TagSection を配置するのも忘れずに！ */}
+//   return <Flex direction='row' gap='sm' wrap='wrap' justify='center'>
+//     <></>
+//   </Flex>
+// }
 
 /* === ページ本体 === */
 function App() {
